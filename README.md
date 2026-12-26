@@ -1,6 +1,6 @@
 # FBB
 Hi there I am "Riyadh Abdulaziz AlQahtani" or "R.A.Q".
-I made this Browser as light as I can and I call it "FlameBird Browser" -the name was chosen as a reference to "OKKU" from the "TOUHOU PROJECT" Suggested from my best friend "HyperAcidx"- the original idea was a browser that creates a virtual session and as soon as it closes all data and cookies gets deleted leaving no digital foot-print behind the user but due to some circumstances it got shrunk down to a "Semi-Browser that works by a Direct Web-View to the search engine 'DuckDuckGo' making it a light alternative to normal browsers and making it more safer because all stored user data are not saved in it since its a web-view that has a FORGET button." 
+I made this Browser as light as I can and I call it "FlameBird Browser" -the name was chosen as a reference to "OKKU" from the "TOUHOU PROJECT" Suggested from my best friend "HyperAcidx"- the original idea was a browser that creates a virtual session and as soon as it closes all data and cookies gets deleted leaving no digital foot-print behind the user but due to some circumstances it got shrunk down to a "Semi-Browser that works by a Direct Web-View to the search engine 'DuckDuckGo' making it a light alternative to normal browsers and making it more safer because all stored user data are not saved in it since its a web-view that has a FORGET button and since it's a browser users can still download files and applications using it." 
 
 CONTENT: 
 
